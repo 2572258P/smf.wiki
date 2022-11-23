@@ -1,4 +1,4 @@
-# Design cores
+# Design Cores
 ## Less data-gaining, but a more accurate matching outcome
  * Normally, users do not actively participate in providing their data or simply, have no time for providing their data.
 # What to be considered
