@@ -1,4 +1,4 @@
-# The cycle consists of Five parts "Suggestion, Research, Implementation, Analysis, Gathering Feedback"
+# The cycle comprises five parts "Suggestion, Research, Implementation, Analysis, Gathering Feedback."
 ## Suggestion: 
 - Bringing new (experimental) ideas for project improvement.
 ## Research
