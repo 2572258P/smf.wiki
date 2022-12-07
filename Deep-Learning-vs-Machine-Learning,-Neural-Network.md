@@ -52,3 +52,5 @@ Reference: https://aws.amazon.com/what-is/neural-network/#:~:text=A%20neural%20n
 - A neural network is a method
 - Teaches computers to process data in a way inspired by the human brain.
 - A machine learning process called deep learning that uses interconnected nodes or neurons in a layered structure that resembles the human brain.
+- Used to learn from their mistakes and improve continuously. 
+   - Thus, artificial neural networks attempt to solve complicated problems, like summarizing documents or recognizing faces, with greater accuracy.
