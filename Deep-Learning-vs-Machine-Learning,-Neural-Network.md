@@ -44,3 +44,11 @@ Reference: https://www.geeksforgeeks.org/difference-between-machine-learning-and
 ## Examples
 ML: Banks, doctor’s offices, and mailboxes all employ machine learning already.
 DL: autonomous algorithms, such as self-driving automobiles or surgical robots. 
+
+# 4
+What is a neural network?
+Reference: https://aws.amazon.com/what-is/neural-network/#:~:text=A%20neural%20network%20is%20a,that%20resembles%20the%20human%20brain.
+## What is a neural network?
+- A neural network is a method
+- Teaches computers to process data in a way inspired by the human brain.
+- A machine learning process called deep learning that uses interconnected nodes or neurons in a layered structure that resembles the human brain.
