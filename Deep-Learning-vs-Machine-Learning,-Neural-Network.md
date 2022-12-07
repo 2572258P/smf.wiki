@@ -1,4 +1,12 @@
 Reference: IBM(https://www.ibm.com/cloud/blog/ai-vs-machine-learning-vs-deep-learning-vs-neural-networks)
+# Key Understandings
+- Deep Learning needs less intervention by humans than Machine learning.
+- Deep Learning uses Neural Networks
+- Deep Learning is a subset of Machine Learning
+
+
+***
+
 
 # 1
 ## Relation diagram
